@@ -1,4 +1,4 @@
-""""Day 006: Library Management System.
+"""Day 006: Library Management System.
 
 Tutor and Writer: Ignatius
 A small command-line library app demonstrating object-oriented programming.
@@ -44,10 +44,12 @@ class Library:
         term = term.strip().casefold()
         if not term:
             return []
-        return [book for book in self.books.values()
-                if term in book.title.casefold()
-                or term in book.author.casefold()
-                or term in book.isbn.casefold()]
+        return [
+            book for book in self.books.values()
+            if term in book.title.casefold()
+            or term in book.author.casefold()
+            or term in book.isbn.casefold()
+        ]
 
     def borrow(self, isbn: str) -> Book:
         book = self._get_book(isbn)
@@ -111,11 +113,17 @@ def display_books(books: list[Book]) -> None:
 
 def run() -> None:
     library = Library()
-    actions = {"1": "Add book", "2": "List all books", "3": "Search books",
-               "4": "Borrow book", "5": "Return book", "6": "List available books",
-               "0": "Exit"}
+    actions = {
+        "1": "Add book",
+        "2": "List all books",
+        "3": "Search books",
+        "4": "Borrow book",
+        "5": "Return book",
+        "6": "List available books",
+        "0": "Exit",
+    }
     while True:
-        print("\\n=== LIBRARY MANAGER ===")
+        print("\n=== LIBRARY MANAGER ===")
         for key, label in actions.items():
             print(f"{key}. {label}")
         choice = input("Choose an option: ").strip()
