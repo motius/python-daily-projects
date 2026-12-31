@@ -49,7 +49,8 @@ Projects are designed to be runnable, readable, and useful as study references. 
 | [003](day-003-password-generator/) | Secure Password Generator | Strings, functions, secure randomness |
 | [004](day-004-expense-tracker/) | Personal Expense Tracker | CSV, file handling, dates, data validation |
 | [005](day-005-grade-management/) | Student Grade Management System | Dictionaries, averages, sorting, JSON, testing |
-| 006 | Coming next | Object-oriented programming and application design |
+| [006](day-006-library-management/) | Library Management System | Classes, dataclasses, search, JSON, object-oriented design |
+| [007](day-007-inventory-management/) | Inventory Management System | Dictionaries, validation, stock operations, JSON, unit testing |
 
 The roadmap will expand as new projects are added. Difficulty is intended to increase gradually; the goal is steady progress rather than rushing through topics.
 
