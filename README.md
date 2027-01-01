@@ -51,6 +51,7 @@ Projects are designed to be runnable, readable, and useful as study references. 
 | [005](day-005-grade-management/) | Student Grade Management System | Dictionaries, averages, sorting, JSON, testing |
 | [006](day-006-library-management/) | Library Management System | Classes, dataclasses, search, JSON, object-oriented design |
 | [007](day-007-inventory-management/) | Inventory Management System | Dictionaries, validation, stock operations, JSON, unit testing |
+| [008](day-008-banking-management/) | Banking Management System | Classes, Decimal, transactions, validation, JSON, unit testing |
 
 The roadmap will expand as new projects are added. Difficulty is intended to increase gradually; the goal is steady progress rather than rushing through topics.
 
